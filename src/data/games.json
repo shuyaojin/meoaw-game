@@ -21085,7 +21085,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -21139,7 +21139,7 @@
       "PC"
     ],
     "basePrice": 58,
-    "discount": 0.35,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -21229,7 +21229,7 @@
       "Mac"
     ],
     "basePrice": 22,
-    "discount": 0,
+    "discount": 0.25,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -21739,7 +21739,7 @@
       "PC"
     ],
     "basePrice": 18,
-    "discount": 0.81,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -21773,7 +21773,7 @@
       "PC"
     ],
     "basePrice": 108,
-    "discount": 0.9,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22023,7 +22023,7 @@
       "PC"
     ],
     "basePrice": 28,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22240,7 +22240,7 @@
       "Linux"
     ],
     "basePrice": 36,
-    "discount": 0,
+    "discount": 0.8,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22333,7 +22333,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22475,7 +22475,7 @@
       "PC"
     ],
     "basePrice": 29,
-    "discount": 0,
+    "discount": 0.6,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22549,14 +22549,14 @@
     "platforms": [
       "PC"
     ],
-    "basePrice": 11,
+    "basePrice": 10,
     "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
       "休闲"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452480/f074bfcc0f39704e11ff35751b1d226456c07a37/header.jpg?t=1795750624",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2452480/f074bfcc0f39704e11ff35751b1d226456c07a37/header.jpg?t=1796130558",
     "release_date": "2023 年 6 月 13 日"
   },
   {
@@ -22680,7 +22680,7 @@
       "独立",
       "抢先体验"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451880/9a5beb6e2bd3076a830d727e3409cd66ee5add72/header.jpg?t=1785715870",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2451880/9a5beb6e2bd3076a830d727e3409cd66ee5add72/header.jpg?t=1796080921",
     "release_date": "2023 年 6 月 16 日"
   },
   {
@@ -22915,7 +22915,7 @@
       "PC"
     ],
     "basePrice": 23,
-    "discount": 0,
+    "discount": 0.5,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -23169,7 +23169,7 @@
       "Linux"
     ],
     "basePrice": 15,
-    "discount": 0.3,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -24532,7 +24532,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -24943,7 +24943,7 @@
       "PC"
     ],
     "basePrice": 15,
-    "discount": 0.6,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -25377,7 +25377,7 @@
       "PC"
     ],
     "basePrice": 22,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -26107,7 +26107,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -26212,7 +26212,7 @@
       "PC"
     ],
     "basePrice": 26,
-    "discount": 0.65,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -26273,7 +26273,7 @@
       "休闲",
       "独立"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441300/8a52aab0434f1b386504906ee0cc542ce13aeb19/header.jpg?t=1795813889",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2441300/8a52aab0434f1b386504906ee0cc542ce13aeb19/header.jpg?t=1796131236",
     "release_date": "2023 年 6 月 4 日"
   },
   {
@@ -26622,7 +26622,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -27225,7 +27225,7 @@
     "platforms": [
       "PC"
     ],
-    "basePrice": 0,
+    "basePrice": 22,
     "discount": 0,
     "rating": 0,
     "dau": 0,
@@ -27235,8 +27235,8 @@
       "休闲",
       "独立"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438630/header.jpg?t=1794613026",
-    "release_date": "2026 年 12 月 1 日"
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2438630/header.jpg?t=1796098476",
+    "release_date": "2026 年 11 月 30 日"
   },
   {
     "id": 2438590,
@@ -27424,7 +27424,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -27753,7 +27753,7 @@
       "PC"
     ],
     "basePrice": 47.99,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -28465,9 +28465,10 @@
     "dau": 0,
     "tags": [
       "冒险",
+      "休闲",
       "独立"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435600/c82c83732887d107f1bc8cf4127c08c09f77cd4b/header.jpg?t=1762699018",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435600/7acba09fa89ab4e7334315a2462deb50a4791317/header.jpg?t=1796051400",
     "release_date": "2023 年 12 月 8 日"
   },
   {
