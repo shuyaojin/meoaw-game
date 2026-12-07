@@ -22494,7 +22494,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.35,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -23448,7 +23448,7 @@
       "Linux"
     ],
     "basePrice": 39,
-    "discount": 0.25,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -25310,7 +25310,7 @@
       "Mac"
     ],
     "basePrice": 6,
-    "discount": 0.4,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -28468,7 +28468,7 @@
       "休闲",
       "独立"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435600/7acba09fa89ab4e7334315a2462deb50a4791317/header.jpg?t=1796533089",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2435600/7acba09fa89ab4e7334315a2462deb50a4791317/header.jpg?t=1796552768",
     "release_date": "2023 年 12 月 8 日"
   },
   {
