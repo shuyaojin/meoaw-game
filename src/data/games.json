@@ -25649,7 +25649,7 @@
       "PC"
     ],
     "basePrice": 28,
-    "discount": 0.2,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -26890,7 +26890,7 @@
       "PC"
     ],
     "basePrice": 36,
-    "discount": 0.75,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -29672,7 +29672,7 @@
       "PC"
     ],
     "basePrice": 18,
-    "discount": 0.3,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
