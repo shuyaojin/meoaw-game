@@ -20883,7 +20883,7 @@
       "PC"
     ],
     "basePrice": 22,
-    "discount": 0.4,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -21548,7 +21548,7 @@
       "PC"
     ],
     "basePrice": 6,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22163,7 +22163,7 @@
       "PC"
     ],
     "basePrice": 25,
-    "discount": 0,
+    "discount": 0.9,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -22240,7 +22240,7 @@
       "Linux"
     ],
     "basePrice": 36,
-    "discount": 0.8,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -26266,7 +26266,7 @@
       "PC"
     ],
     "basePrice": 11,
-    "discount": 0,
+    "discount": 0.7,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -26830,7 +26830,7 @@
       "休闲",
       "独立"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439810/4b5c948c9277345fbacfc67e2dac03e61d008cf4/header.jpg?t=1794916556",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2439810/4b5c948c9277345fbacfc67e2dac03e61d008cf4/header.jpg?t=1797354994",
     "release_date": "2024 年 6 月 17 日"
   },
   {
@@ -27140,7 +27140,7 @@
       "Linux"
     ],
     "basePrice": 25,
-    "discount": 0,
+    "discount": 0.9,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -27299,7 +27299,7 @@
       "PC"
     ],
     "basePrice": 11,
-    "discount": 0.5,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -27889,14 +27889,14 @@
     "platforms": [
       "PC"
     ],
-    "basePrice": 22,
+    "basePrice": 0,
     "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
       "音频制作"
     ],
-    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436790/header.jpg?t=1690459352",
+    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436790/header.jpg?t=1797272338",
     "release_date": "2023 年 6 月 7 日"
   },
   {
@@ -28478,7 +28478,7 @@
       "PC"
     ],
     "basePrice": 18,
-    "discount": 0.7,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
@@ -28983,7 +28983,7 @@
       "PC"
     ],
     "basePrice": 11,
-    "discount": 0.65,
+    "discount": 0,
     "rating": 0,
     "dau": 0,
     "tags": [
